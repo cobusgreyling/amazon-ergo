@@ -1,0 +1,8 @@
+This repository is an unofficial guide to Amazon Ergo.
+
+Amazon Ergo, the model weights, and the Amazon Ergo Open-Weights License are published by Amazon Frontier Model Research. This repository does not include those weights and is not maintained by Amazon or AWS.
+
+Guide text and example code in this repository are licensed under the MIT license in LICENSE. That license does not apply to the model.
+
+Official launch post: https://www.aboutamazon.com/amazon-ergo
+Weights: https://huggingface.co/Amazon-FMR/Ergo
